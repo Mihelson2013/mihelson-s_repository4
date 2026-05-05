@@ -1,0 +1,65 @@
+.car{
+	width: 600px;
+	height: 130px;
+	border: 2px solid #ffafcc;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	box-shadow: 0 0 5px black;
+	margin-bottom: 20px;
+	border-radius: 10px;
+	background: #bde0fe;
+	padding: 40px;
+}
+.car__title{
+	font-size: 17px;
+	font-weight: 700;
+	font-family: Arial;
+}
+.car__input{
+	width: 400px;
+}
+.car__button{
+	background:#cdb4db;
+	border: 2px solid #023047;
+	border-radius: 10px;
+	padding: 6px;
+}
+.car__button:hover{
+	cursor: pointer;
+	background: #ffc8dd;
+}
+.cars{
+	width: 500px;
+	height: 550px;
+	background: #bde0fe;
+	margin: auto;
+	border-radius: 10px;
+}
+.card{
+	width: 600px;
+	background: #bde0fe;
+	margin: auto;
+	border-radius: 10px;
+	padding-top: 50px;
+	padding-bottom: 50px;
+}
+.card__image{
+	width: 500px;
+	height: 400px;
+}
+.card__title{
+	text-align: center;
+	font-family: Arial;
+	font-size: 40px;
+	margin-top: 20px;
+	margin: 0;
+}
+.card__text{
+	text-align: center;
+	font-family: Arial;
+	font-size: 25px;
+	margin: 0;
+}
